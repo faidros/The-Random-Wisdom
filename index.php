@@ -8,11 +8,26 @@
         body {
             font-family: Arial, sans-serif;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
+            justify-content: flex-start;
             align-items: center;
             height: 100vh;
             margin: 0;
+            padding-top: 15vh;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .image-container {
+            margin-top: 10px;
+        }
+        .image-container img {
+            max-width: 300px;
+            height: auto;
+        }
+        .page-header {
+            color: white;
+            font-size: 14px;
+            margin-bottom: 20px;
+            opacity: 0.8;
         }
         .container {
             background: white;
@@ -47,6 +62,7 @@
     </style>
 </head>
 <body>
+    <p class="page-header">This page contains randomized wisdom</p>
     <div class="container">
         <h1>Today's wisdom</h1>
         <?php
@@ -65,6 +81,9 @@
         ?>
         <div class="result"><?php echo htmlspecialchars($result); ?></div>
         <button onclick="location.reload()">Give me another one!</button>
+    </div>
+    <div class="image-container">
+        <img src="tanke.png" alt="Tanke">
     </div>
 </body>
 </html>
